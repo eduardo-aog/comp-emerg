@@ -1,0 +1,14 @@
+# Entorno virtual 
+.env
+.venv
+/venv
+venv
+env
+/venv
+/env
+/.env
+
+# Imágenes y datasets
+/PetImages
+PetImages/
+semana1-keras/PetImages
