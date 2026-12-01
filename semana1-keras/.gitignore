@@ -1,4 +1,4 @@
-# Entorno virtual 
+# Entorno virtual
 .env
 .venv
 /venv
@@ -12,3 +12,10 @@ env
 /PetImages
 PetImages/
 semana1-keras/PetImages
+/PetImagesSmall
+PetImagesSmall/
+semana1-keras/PetImagesSmall
+
+# Archivos de Keras
+*.keras
+model.png
