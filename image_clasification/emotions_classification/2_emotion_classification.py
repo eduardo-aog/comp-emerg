@@ -34,7 +34,7 @@ def data_augmentation(images):
 
 
 # Aplica data_augmentation solo al train (comentado para entrenar más rápido inicialmente)
-# train_ds = train_ds.map(lambda img, label: (data_augmentation(img), label), num_parallel_calls=2)
+train_ds = train_ds.map(lambda img, label: (data_augmentation(img), label), num_parallel_calls=2)
 
 train_ds = train_ds.prefetch(buffer_size=tf_data.AUTOTUNE)
 val_ds = val_ds.prefetch(buffer_size=tf_data.AUTOTUNE)
@@ -78,7 +78,7 @@ model.compile(
 model.fit(train_ds, epochs=epochs, callbacks=callbacks, validation_data=val_ds)
 
 # Aquí puedes cambiar la ruta a la imagen que desees
-img = keras.utils.load_img("Emotions/surprised/im7.png", target_size=image_size)
+img = keras.utils.load_img("Emotions/happy/im7.png", target_size=image_size)
 plt.imshow(img)
 plt.show()
 
