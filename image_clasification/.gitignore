@@ -1,0 +1,30 @@
+# Entornos virtuales y variables de entorno
+.env
+.venv/
+venv/
+env/
+
+# Caché y archivos compilados de Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Imágenes, datasets y archivos comprimidos
+PetImages/
+PetImagesSmall/
+Emotions/
+emotions/
+*.zip
+
+# Modelos y artefactos generados de Keras / TensorFlow
+*.keras
+*.h5
+model.png
+
+# Sistema operativo y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

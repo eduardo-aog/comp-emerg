@@ -22,7 +22,8 @@ for images, labels in train_ds.take(1):
     for i in range(9):
         ax = plt.subplot(3, 3, i + 1)
         plt.imshow(np.array(images[i]).astype("uint8"))
-        plt.title(int(labels[i]))
+        class_names = train_ds.class_names
+        plt.title(class_names[int(labels[i])])
         plt.axis("off")
 
 plt.show()
